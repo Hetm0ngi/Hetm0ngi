@@ -3,7 +3,7 @@
 <p align="center">⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
 <p align="center">⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
 <p align="center">⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
-<p align="center">🐚  ⠀$\color{#2d2d73}{\text{Lynette⠀ ⠀⠀ Mikaela}}$⠀ 🪽
+<p align="center">$\color{#2d2d73}{\text{🐚  ⠀Lynette⠀ ⠀⠀ Mikaela⠀ 🪽}}$
 <p align="center">$\color{#4e60cf}{\text{‿ ⠀ADD ⠀+ ⠀Autism ⠀‿}}$
 <p align="center">$\color{#7685e1}{\text{⚓︎   ⠀Always on iwc,  ⠀dniuc/f unless stated otherwise.}}$
 <p align="center">$\color{#76a7e2}{\text{ﾒ  ⠀Pro/darkshippers DNI  ⠀☸︎}}$
