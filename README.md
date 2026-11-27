@@ -14,4 +14,11 @@
   </a>
 </p>
 <br clear="both"/>
-<p align="center">wip
+
+#
+<p align="center">⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
+  <p align="center"><a href=https://linneabrr4.straw.page/>straw<a/>${\textsf{\color{#76a7e2} ⠀ᛝ ⠀}}$<a href=https://yeosangie.atabook.org/>ata<a/>${\textsf{\color{#7685e1} ⠀ᛝ ⠀}}$ <a href=https://en.pronouns.page/@otterism459/>prns<a/>${\textsf{\color{#4e60cf} ⠀ᛝ ⠀}}$ <a href=https://guns.lol/sangiee>guns<a/>
+<p align="center">⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
+<p align="center">$\color{#76a7e2}{\text{Check out my bf's github!!! ↓}}$
+<p align="center"><a href=https://github.com/hanhaology/><img src=https://files.catbox.moe/e7vf2z.png />
+<p align="center">$\color{#4e60cf}{\text{Me + him <3}}$
