@@ -1,4 +1,4 @@
-<img align="right" width="490" height="640" src=https://files.catbox.moe/21y2ak.webp alt="image" />
+<img align="right" width="480" height="630" src=https://files.catbox.moe/21y2ak.webp alt="image" />
 <p align="center">⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
 <p align="center">⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
 <p align="center">⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
@@ -13,4 +13,3 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=nellihev&cover_image=true&theme=novatorem&show_offline=true&background_color=101010&interchange=false&profanity=false&hide_remaster=false&bar_color=7685e1&bar_color_cover=false">
   </a>
 </p>
-<p align="center">WIP !
